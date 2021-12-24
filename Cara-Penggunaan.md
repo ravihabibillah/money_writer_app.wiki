@@ -4,7 +4,7 @@ Selamat datang di Wiki Money Writer App.
 
 Disini adalah cara penggunaan aplikasi Money Writer App.
 
-## Tampilan Halaman Utama
+# Halaman Utama
 Ringkasan
 
 ## Memilih bulan untuk menampilkan Transaksi tertentu.
@@ -15,4 +15,4 @@ Ringkasan
 
 ## Menghapus Transaksi
 
-## Tampilan Halaman Kategori
+# Tampilan Halaman Kategori
