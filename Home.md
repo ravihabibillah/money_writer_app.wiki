@@ -4,4 +4,4 @@ Selamat datang di Wiki Money Writer App.
 
 Disini adalah cara penggunaan aplikasi Money Writer App.
 
-Lihat cara penggunaan
+Lihat [Cara Penggunaan](https://github.com/ravihabibillah/money_writer_app/wiki/Cara-Penggunaan)
