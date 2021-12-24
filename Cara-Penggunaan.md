@@ -7,7 +7,7 @@ Disini adalah cara penggunaan aplikasi Money Writer App.
 # Halaman Utama
 Ringkasan
 
-## Memilih bulan untuk menampilkan Transaksi tertentu.
+## Memilih bulan untuk menampilkan Transaksi tertentu
 
 ## Membuat Transaksi baru
 
@@ -15,4 +15,18 @@ Ringkasan
 
 ## Menghapus Transaksi
 
-# Tampilan Halaman Kategori
+## Membuat laporan Transaksi
+Menjadi pdf
+
+# Halaman Kategori
+Ringkasan
+
+## Membuat Kategori baru
+
+## Mengubah Kategori
+
+## Menghapus Kategori
+
+# Halaman Grafik
+
+## Memilih bulan untuk menampilkan Grafik bulan tertentu
