@@ -1,5 +1,5 @@
 # Tampilan Halaman Utama
-Ketika membuka aplikasi Money Writer, aplikasi akan akan menampilakn halaman utama transaksi.
+Ketika membuka aplikasi Money Writer, aplikasi akan akan menampilkan halaman utama transaksi.
 
 Demo :
 
