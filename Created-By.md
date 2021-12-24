@@ -1,4 +1,4 @@
-### Pembuat Money Writer App : 
+### Pembuat Money Writer App
 
 [Muhammad Ravi Habibillah](https://github.com/ravihabibillah)
 
